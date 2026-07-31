@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 56" width="220" height="56" role="img" aria-label="AMIS">
+  <rect x="0" y="8" width="40" height="40" rx="4" fill="#D32F2F"/>
+  <path d="M12 38 L20 16 L28 38 M15.5 30 H24.5" stroke="#FFFFFF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="50" y="37" font-family="Poppins, Arial, sans-serif" font-weight="700" font-size="28" fill="#212529">AMIS</text>
+</svg>

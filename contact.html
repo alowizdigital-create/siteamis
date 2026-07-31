@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — APPROMAT INDUSTRIEL ET SERVICES SARL</title>
+<meta name="description" content="Contactez AMIS pour une demande de devis ou une question technique sur nos produits métallurgiques et industriels.">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav container">
+    <!-- <a href="index.html" class="nav__logo"><img src="assets/img/logo-amis.svg" alt="AMIS"></a> -->
+    <a href="index.html" class="nav__logo"> <span style="font-weight: bold; color: red;">APPROMAT</span> <span style="font-weight: bold; color: black;"> INDUSTRIEL ET SERVICES SARL</span> </a>
+
+    <button class="nav__toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav__links">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="produits.html">Produits</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="a-propos.html">À propos</a></li>
+      <li><a href="contact.html" class="is-active">Contact</a></li>
+      <!-- <li><a href="contact.html" class="nav__cta">Demander un devis</a></li> -->
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="breadcrumb">Parlons de votre projet</span>
+      <h1>Contactez-nous</h1>
+      <p>Une question technique, une demande de devis ? Notre équipe vous répond sous 48h.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="grid-2" style="align-items: start;">
+
+        <div>
+          <h2 style="font-size: 1.6rem; margin-bottom: 24px;">Demande de devis / contact</h2>
+          <form id="contact-form" novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="nom">Nom complet *</label>
+                <input type="text" id="nom" name="nom" required>
+              </div>
+              <div class="field">
+                <label for="entreprise">Entreprise</label>
+                <input type="text" id="entreprise" name="entreprise">
+              </div>
+              <div class="field">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" required>
+              </div>
+              <div class="field">
+                <label for="telephone">Téléphone</label>
+                <input type="tel" id="telephone" name="telephone">
+              </div>
+              <div class="field field--full">
+                <label for="produit">Produit concerné</label>
+                <input type="text" id="produit" name="produit" placeholder="Ex : Coudes acier SCH40">
+              </div>
+              <div class="field field--full">
+                <label for="message">Message *</label>
+                <textarea id="message" name="message" required placeholder="Décrivez votre besoin : référence, quantité, délai souhaité..."></textarea>
+              </div>
+            </div>
+            <button type="submit" class="btn btn--primary">Envoyer la demande</button>
+            <p class="form-note">En soumettant ce formulaire, votre client mail s'ouvrira avec un message pré-rempli à destination de notre équipe — il vous suffira de l'envoyer.</p>
+            <p id="form-status" class="form-status"></p>
+          </form>
+        </div>
+
+        <div class="card">
+          <h2 style="font-size: 1.3rem; margin-bottom: 24px;">Nos coordonnées</h2>
+          <div class="contact-info">
+            <div class="contact-info__item">
+              <div class="contact-info__icon">@</div>
+              <div>
+                <h4>Email</h4>
+                <p>etsservicesami@gmail.com</p>
+              </div>
+            </div>
+            <div class="contact-info__item">
+              <div class="contact-info__icon">T</div>
+              <div>
+                <h4>Téléphone</h4>
+                <p>237 659887258 / 237699932222</p>
+              </div>
+            </div>
+            <div class="contact-info__item">
+              <div class="contact-info__icon">A</div>
+              <div>
+                <h4>Adresse</h4>
+                <p>Zone industrielle, Cameroun</p>
+              </div>
+            </div>
+            <div class="contact-info__item">
+              <div class="contact-info__icon">H</div>
+              <div>
+                <h4>Horaires</h4>
+                <p>Lundi – Vendredi, 8h30 – 18h00</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h5> APPROMAT INDUSTRIEL ET SERVICES SARL</h5>
+        <p>Fournisseur de matériels industriels — produits métallurgiques, quincaillerie industrielle et solutions de maintenance pour les industries.</p>
+      </div>
+      <div>
+        <h5>Navigation</h5>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="produits.html">Produits</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Produits</h5>
+        <ul>
+          <li><a href="produits.html?categorie=coudes">Coudes acier</a></li>
+          <li><a href="produits.html?categorie=brides">Brides industrielles</a></li>
+          <li><a href="produits.html?categorie=tubes">Tubes inox</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <ul>
+          <li>etsservicesami@gmail.com </li>
+          <li> 237 659887258 / 237699932222</li>
+          <li>Zone industrielle, Cameroun</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 AMIS. Tous droits réservés.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
